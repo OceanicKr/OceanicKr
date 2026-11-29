@@ -137,7 +137,7 @@
 
 <text x="96" y="1070" class="it">GitHub, last 12 months</text><text x="96" y="1100" class="ds">151 contributions · 131 commits</text><text x="96" y="1128" class="ds">2 pull requests · 13 repos contributed to</text>
 <text x="96" y="1690" class="it">Languages</text><text x="96" y="1720" class="ds">JavaScript 36.6% · Python 32.5% · HTML 12.8%</text><text x="96" y="1748" class="ds">CSS 12.3% · C++ 4.9% · Shell 0.8%</text>
-<text x="96" y="2090" class="it">GitHub, all time</text><text x="96" y="2120" class="ds">12 public repos · 1 star</text><text x="96" y="2148" class="ds">longest streak 3 days · current streak 3 days</text>
+<text x="96" y="2090" class="it">GitHub, all time</text><text x="96" y="2120" class="ds">12 public repos · 1 star</text><text x="96" y="2148" class="ds">longest streak 3 days · current streak 0 days</text>
 <circle cx="70" cy="1500" r="6" fill="#0d1117" stroke="#6fd3e8" stroke-width="2"/><text x="96" y="1505" class="dep">▼ 1,000 m</text>
 <text x="96" y="1550" class="h">Tools</text>
 <text x="96" y="1598" class="it">Python · C++ · Java · ROS 2</text>
